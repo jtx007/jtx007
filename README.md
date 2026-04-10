@@ -1,3 +1,3 @@
-## James Thomas - Full Stack Engineer / Frontend Leaning 👋
+## James Thomas - Full Stack Engineer 👋
 
 
