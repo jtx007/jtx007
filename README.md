@@ -1,3 +1,3 @@
-## James Thomas - Full Stack Engineer 👋
+## James Thomas - Full Stack Engineer 🤠
 
 
